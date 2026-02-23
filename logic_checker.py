@@ -69,7 +69,7 @@ print()
 # -----------------------------------------------------📌 Step 9: Debugging Task--------------------------------
 # if Age >= 18
 #     if grade >= "C"
-#         print("You passed")
+#     print("You passed")
 #     else:
 #         print("You are failed")    
 
@@ -81,3 +81,5 @@ if Age >= 18:
         print("You passed")
     else:
         print("You are failed")    
+    
+     
